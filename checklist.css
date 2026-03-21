@@ -1,0 +1,188 @@
+.checklist-header {
+  background: linear-gradient(135deg, #7950F2, #9775FA);
+}
+
+.page-nav-btn.active {
+  background: #7950F2 !important;
+  border-color: #7950F2 !important;
+}
+
+/* 진행률 카드 */
+.progress-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  border: 2px solid #DEE2E6;
+  margin-bottom: 20px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: #212529;
+}
+
+.progress-bar {
+  background: #E9ECEF;
+  border-radius: 10px;
+  height: 14px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #7950F2, #9775FA);
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+  width: 0%;
+}
+
+.reset-btn {
+  background: none;
+  border: 1px solid #DEE2E6;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  color: #868E96;
+  cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif;
+  transition: all 0.15s;
+}
+
+.reset-btn:hover {
+  border-color: #E03131;
+  color: #E03131;
+}
+
+/* 탭 */
+.tab-wrap {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 9px 16px;
+  border-radius: 24px;
+  border: 2px solid #DEE2E6;
+  background: white;
+  color: #495057;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif;
+  transition: all 0.15s;
+}
+
+.tab:hover { border-color: #7950F2; color: #7950F2; }
+.tab.active { background: #7950F2; border-color: #7950F2; color: white; }
+
+/* 체크리스트 섹션 */
+.cl-section {
+  margin-bottom: 32px;
+}
+
+.cl-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-radius: 12px 12px 0 0;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.cl-section-title .cl-count {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  font-weight: 500;
+}
+
+.bg-hospital-mom  { background: #C2255C; }
+.bg-hospital-baby { background: #1971C2; }
+.bg-feeding       { background: #E8590C; }
+.bg-sleep         { background: #7950F2; }
+.bg-bath          { background: #0C8599; }
+.bg-clothes       { background: #2F9E44; }
+.bg-outdoor       { background: #5C7CFA; }
+
+.cl-items {
+  background: white;
+  border: 2px solid #DEE2E6;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+}
+
+.cl-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #F1F3F5;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.cl-item:last-child { border-bottom: none; }
+.cl-item:hover { background: #F8F9FA; }
+
+.cl-item.checked { background: #F8F9FA; }
+.cl-item.checked .cl-text { color: #ADB5BD; text-decoration: line-through; }
+
+/* 커스텀 체크박스 */
+.cl-checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 2px solid #DEE2E6;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  font-size: 14px;
+}
+
+.cl-item.checked .cl-checkbox {
+  background: #7950F2;
+  border-color: #7950F2;
+  color: white;
+}
+
+.cl-text {
+  font-size: 1rem;
+  color: #212529;
+  flex: 1;
+  transition: all 0.15s;
+}
+
+.cl-badge {
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #F1F3F5;
+  color: #868E96;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cl-badge.essential {
+  background: #FFF4EE;
+  color: #E8590C;
+  font-weight: 700;
+}
+
+.info-section h2 { color: #7950F2 !important; }
+
+@media (max-width: 640px) {
+  .tab { padding: 7px 12px; font-size: 0.85rem; }
+  .cl-item { padding: 12px 16px; }
+  .cl-text { font-size: 0.95rem; }
+}
