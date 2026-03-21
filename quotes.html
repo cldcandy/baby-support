@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="육아하는 부모님을 위한 응원 글과 명언 모음. 지치고 힘들 때 마음을 따뜻하게 해줄 글귀를 매일 만나보세요.">
+  <meta name="keywords" content="육아 응원글, 육아 명언, 엄마 응원글, 아빠 응원글, 육아 좋은글, 부모 명언, 육아 힘들때, 카카오톡 육아글">
+  <meta property="og:title" content="육아 응원 글·명언 모음 — 지친 부모님을 위한 따뜻한 글귀">
+  <meta property="og:description" content="육아하는 부모님을 위한 응원 글 모음. 오늘도 수고한 당신에게 따뜻한 글귀를 전합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baby-support.vercel.app/quotes.html">
+  <link rel="canonical" href="https://baby-support.vercel.app/quotes.html">
+  <title>육아 응원 글·명언 모음 — 지친 부모님을 위한 따뜻한 글귀</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="quotes.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="baby-quotes-header">
+    <div class="container">
+      <div class="header-icon">💌</div>
+      <h1>육아 응원 글 모음</h1>
+      <p>오늘도 수고한 당신에게 전하는 따뜻한 글귀</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-nav">
+      <a href="index.html" class="page-nav-btn">💰 지원금</a>
+      <a href="parenting.html" class="page-nav-btn">👶 육아 정보</a>
+      <a href="quotes.html" class="page-nav-btn active">💌 응원 글</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="ad-area">광고</div>
+  </div>
+
+  <main class="container">
+
+    <section class="today-quote baby-today">
+      <div class="today-label">💌 오늘의 응원 글</div>
+      <blockquote id="todayQuote"></blockquote>
+      <cite id="todayAuthor"></cite>
+    </section>
+
+    <div class="tab-wrap">
+      <button class="tab active" onclick="filterQuotes('all', event)">전체</button>
+      <button class="tab" onclick="filterQuotes('mom', event)">엄마에게</button>
+      <button class="tab" onclick="filterQuotes('dad', event)">아빠에게</button>
+      <button class="tab" onclick="filterQuotes('baby', event)">아이에게</button>
+      <button class="tab" onclick="filterQuotes('hard', event)">힘들 때</button>
+      <button class="tab" onclick="filterQuotes('growth', event)">성장</button>
+    </div>
+
+    <div class="quotes-grid" id="quotesGrid"></div>
+
+    <div class="ad-area">광고</div>
+
+    <section class="info-section">
+      <h2>육아, 혼자가 아닙니다</h2>
+      <p>육아는 세상에서 가장 힘들고 가장 보람 있는 일입니다. 지치고 힘든 날에는 잠깐 쉬어가도 괜찮습니다. 오늘도 아이 곁에 있어준 것만으로 충분합니다.</p>
+      <div class="faq">
+        <div class="faq-item">
+          <strong>카카오톡으로 공유하는 방법</strong>
+          <p>글 아래 복사 버튼을 누르면 클립보드에 복사됩니다. 카카오톡에 붙여넣기 해서 소중한 분들과 나눠보세요.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>오늘도 육아하는 모든 부모님을 응원합니다.</p>
+      <p>© 2026 출산·육아 정보 모음</p>
+    </div>
+  </footer>
+
+  <script src="quotes.js"></script>
+
+</body>
+</html>

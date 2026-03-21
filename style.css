@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --birth:     #E8590C;
+  --monthly:   #2F9E44;
+  --leave:     #1971C2;
+  --medical:   #C2255C;
+  --childcare: #7950F2;
+  --local:     #0C8599;
+  --bg:        #F8F9FA;
+  --text:      #212529;
+  --subtext:   #495057;
+  --border:    #DEE2E6;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 헤더 */
+header {
+  background: linear-gradient(135deg, #E8590C, #FF8C42);
+  color: white;
+  text-align: center;
+  padding: 48px 20px 40px;
+}
+
+.header-icon { font-size: 48px; margin-bottom: 12px; }
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 16px;
+}
+
+.year-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 20px;
+  padding: 4px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* 페이지 네비게이션 */
+.page-nav {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.page-nav-btn {
+  flex: 1;
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  background: white;
+  color: #495057;
+  border: 2px solid var(--border);
+  transition: all 0.15s;
+}
+
+.page-nav-btn.active {
+  background: #E8590C;
+  color: white;
+  border-color: #E8590C;
+}
+
+.page-nav-btn:hover:not(.active) {
+  border-color: #ADB5BD;
+}
+
+/* 광고 */
+.ad-area {
+  background: #E9ECEF;
+  border: 1px dashed #ADB5BD;
+  border-radius: 8px;
+  text-align: center;
+  padding: 40px;
+  color: #868E96;
+  font-size: 0.9rem;
+  margin: 20px 0;
+}
+
+/* 총 금액 카드 */
+.total-card {
+  background: linear-gradient(135deg, #E8590C, #FF8C42);
+  color: white;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.total-label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 12px;
+}
+
+.total-amount {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.total-amount strong {
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.total-card p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* 빠른 메뉴 */
+.quick-nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 0 0 24px;
+}
+
+.nav-btn {
+  display: block;
+  text-align: center;
+  padding: 14px 8px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  color: white;
+  transition: transform 0.1s, opacity 0.1s;
+}
+
+.nav-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+
+.c-birth     { background: var(--birth); }
+.c-monthly   { background: var(--monthly); }
+.c-leave     { background: var(--leave); }
+.c-medical   { background: var(--medical); }
+.c-childcare { background: var(--childcare); }
+.c-local     { background: var(--local); }
+
+/* 섹션 */
+section { margin-bottom: 48px; }
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid;
+}
+
+.section-title .icon { font-size: 2rem; }
+.section-title h2 { font-size: 1.7rem; font-weight: 900; }
+
+.c-birth-title     { border-color: var(--birth);     color: var(--birth); }
+.c-monthly-title   { border-color: var(--monthly);   color: var(--monthly); }
+.c-leave-title     { border-color: var(--leave);     color: var(--leave); }
+.c-medical-title   { border-color: var(--medical);   color: var(--medical); }
+.c-childcare-title { border-color: var(--childcare); color: var(--childcare); }
+.c-local-title     { border-color: var(--local);     color: var(--local); }
+
+/* 카드 그리드 */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+/* 카드 */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  border: 2px solid var(--border);
+  transition: box-shadow 0.2s;
+}
+
+.card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+
+.card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card p { color: var(--subtext); font-size: 1rem; }
+
+.card ul { list-style: none; padding: 0; }
+.card ul li { color: var(--subtext); padding: 4px 0; font-size: 1rem; }
+.card ul li::before { content: "✓ "; font-weight: 700; }
+
+/* 하이라이트 카드 */
+.c-birth-card     { border-left: 5px solid var(--birth); }
+.c-monthly-card   { border-left: 5px solid var(--monthly); }
+.c-leave-card     { border-left: 5px solid var(--leave); }
+.c-medical-card   { border-left: 5px solid var(--medical); }
+.c-childcare-card { border-left: 5px solid var(--childcare); }
+.c-local-card     { border-left: 5px solid var(--local); }
+
+.c-birth-card.highlight     { border-color: var(--birth);     background: #FFF4EE; }
+.c-monthly-card.highlight   { border-color: var(--monthly);   background: #EBFBEE; }
+.c-leave-card.highlight     { border-color: var(--leave);     background: #E7F5FF; }
+.c-medical-card.highlight   { border-color: var(--medical);   background: #FFF0F6; }
+.c-childcare-card.highlight { border-color: var(--childcare); background: #F3F0FF; }
+.c-local-card.highlight     { border-color: var(--local);     background: #E3FAFC; }
+
+/* 금액 강조 */
+.amount {
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: 8px 0;
+}
+
+.amount strong {
+  font-size: 1.5rem;
+  color: #E8590C;
+  font-weight: 900;
+}
+
+/* 태그 */
+.tag {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.07);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* SEO 섹션 */
+.info-section {
+  background: white;
+  border-radius: 14px;
+  padding: 32px;
+  margin-bottom: 32px;
+  border: 2px solid var(--border);
+}
+
+.info-section h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  margin-top: 24px;
+  color: #E8590C;
+}
+
+.info-section h2:first-child { margin-top: 0; }
+.info-section p { color: var(--subtext); margin-bottom: 10px; }
+
+.faq { margin-top: 16px; }
+
+.faq-item {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+.faq-item strong { display: block; margin-bottom: 6px; font-size: 1rem; }
+.faq-item p { margin: 0; font-size: 0.95rem; }
+
+/* 푸터 */
+footer {
+  background: #343A40;
+  color: #ADB5BD;
+  text-align: center;
+  padding: 32px 20px;
+  font-size: 0.9rem;
+  line-height: 2;
+}
+
+/* 모바일 */
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  header h1 { font-size: 1.7rem; }
+  .quick-nav { grid-template-columns: repeat(2, 1fr); }
+  .card-grid { grid-template-columns: 1fr; }
+  .section-title h2 { font-size: 1.4rem; }
+}
